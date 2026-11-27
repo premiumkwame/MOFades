@@ -1,5 +1,5 @@
 /* =============================================
-   FADE FLEX STUDIOS — script.js
+   MO Fades — script.js
    Theme (no-flash), Hamburger, Image fallbacks
    ============================================= */
 

@@ -1,5 +1,5 @@
 /* =============================================
-   FADE FLEX STUDIOS — product.js
+   MO Fades — product.js
    Services · Image Crossfade · Calendar · Booking
    ============================================= */
 
@@ -26,7 +26,7 @@ const SERVICES = [
    OWNER CONFIG
    ============================================================ */
 const OWNER_EMAIL           = 'kransly007@gmail.com';
-const SHOP_NAME             = 'Fade Flex Studios';
+const SHOP_NAME             = 'MO Fades';
 const SHOP_LOCATION         = 'Accra, Ghana';
 const BOOKING_DURATION_MINS = 60;
 
@@ -476,17 +476,17 @@ function submitBooking() {
     `${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}` +
     `T${pad(d.getHours())}${pad(d.getMinutes())}${pad(d.getSeconds())}`;
 
-  const uid  = `ffs-${Date.now()}@fadeflex.com`;
+  const uid  = `ffs-${Date.now()}@MOFades.com`;
   const desc = [
     `Client: ${name}`, `Phone: ${phone}`, `Email: ${email || 'N/A'}`,
     `Service: ${selectedService.name} ${selectedService.price}`,
-    `Gender: ${currentGender}`, `Booked via Fade Flex Studios`,
+    `Gender: ${currentGender}`, `Booked via MO Fades`,
   ].join('\\n');
 
   const ics = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Fade Flex Studios//Booking//EN',
+    'PRODID:-//MO Fades//Booking//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:REQUEST',
     'BEGIN:VEVENT',
@@ -509,7 +509,7 @@ function submitBooking() {
   const burl = URL.createObjectURL(blob);
   const a    = Object.assign(document.createElement('a'), {
     href:     burl,
-    download: `fadeFlex-${selectedDate.toISOString().slice(0,10)}.ics`,
+    download: `MOFades-${selectedDate.toISOString().slice(0,10)}.ics`,
   });
   document.body.appendChild(a);
   a.click();
